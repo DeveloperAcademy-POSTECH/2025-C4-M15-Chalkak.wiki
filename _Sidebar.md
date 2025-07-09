@@ -21,3 +21,4 @@
 ## 📍 Why ?
 - [왜 MVVM 사용해 ?](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 - [왜 Coordinator Pattern 사용해 ?](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
+
