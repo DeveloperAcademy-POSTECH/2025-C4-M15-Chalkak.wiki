@@ -3,8 +3,7 @@
 - [Ground Rule](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 
 ## 📂 Development Log
-#### Task 단위 네이밍 (ex. Vision으로 위치 피드백 제공하기)
-
+#### Task 단위 네이밍
 - [Vision Bounding Box](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 
 
