@@ -8,8 +8,8 @@
 #### 기울기
 - [기울기 값 받아오기](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/CoreMotion-%ED%99%9C%EC%9A%A9%ED%95%B4%EC%84%9C-%EA%B8%B0%EC%9A%B8%EA%B8%B0-%EB%B0%9B%EC%95%84%EC%98%A4%EA%B8%B0)
 - [Task(Issue) 단위](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
-#### 기능 단위 네이밍
-- [Task(Issue) 단위](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
+#### 실루엣
+- [실루엣](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/실루엣-오버레이)
 - [Task(Issue) 단위](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 #### 기능 단위 네이밍
 - [동영상 저장하기](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/%EB%8F%99%EC%98%81%EC%83%81-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0)
