@@ -41,6 +41,10 @@ case .authorized:
     setUpCamera()
 ```
 
+
+***
+
+
 ## 클래스 구조
 
 ### 프로퍼티
@@ -56,7 +60,7 @@ let videoOutput: AVCaptureVideoDataOutput
 
 ### 주요 메서드
 
-#### 카메라 설정`setUpCamera()`
+카메라 설정 `setUpCamera()`
 
 ```swift
 if let device = findBestBackCamera()
@@ -153,6 +157,10 @@ device.focusMode = .autoFocus
 device.focusPointOfInterest = point
 device.exposurePointOfInterest = point
 ```
+
+
+***
+
 
 ## 컴포넌트 연동
 
