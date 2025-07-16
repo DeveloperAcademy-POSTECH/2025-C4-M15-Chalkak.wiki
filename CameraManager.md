@@ -1,17 +1,22 @@
-
-
-# CameraManager
-
-CameraManager는 Chalkak 앱의 카메라 기능을 담당 매니저
-
-AVFoundation 프레임워크를 기반으로 카메라 세션 관리, 비디오 녹화, 줌 조절, 카메라 전환 등의 기능을 제공합니다.
+> ### 정의 
+> Chalkak 앱의 카메라 기능을 담당하는 매니저 클래스 <br/>
+> AVFoundation 프레임워크를 기반으로 카메라 세션 관리, 비디오 녹화, 줌 조절, 카메라 전환 등의 기능을 제공합니다.
 
 ## 주요 기능
 
 ### 카메라 초기화 및 설정
 - 후면 카메라 중 최고 성능 카메라 자동 선택 (가상 카메라 우선)
-- [지원카메라타입](https://developer.apple.com/documentation/avfoundation/avcapturedevice/devicetype-swift.struct) TripleCamera, DualWideCamera, DualCamera, WideAngleCamera
 - 비디오 데이터 출력 설정 및 바운딩 박스 매니저 연동
+- [지원카메라타입](https://developer.apple.com/documentation/avfoundation/avcapturedevice/devicetype-swift.struct) <br/> 
+>가상카메라
+- TripleCamera
+- DualWideCamera
+- DualCamera
+
+>물리 카메라(단일렌즈)
+- WideAngleCamera
+
+
 
 ### 녹화 기능
 - 동영상 녹화 시작/정지
