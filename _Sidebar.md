@@ -12,7 +12,7 @@
 - [실루엣](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/실루엣-오버레이)
 - [Task(Issue) 단위](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 #### 기능 단위 네이밍
-- [CameraManger](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/%EB%8F%99%EC%98%81%EC%83%81-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0)
+- [CameraManger](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/CameraManager)
 - [Task(Issue) 단위](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 
 ## 📍 Why ?
