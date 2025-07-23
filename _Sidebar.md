@@ -13,7 +13,7 @@
 - [Task(Issue) 단위](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 #### 기능 단위 네이밍
 - [CameraManger](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/CameraManager)
-- [카메라 줌/전환 로직) 단위](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A4%8C-%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B3%BC-%EB%A0%8C%EC%A6%88-%EC%A0%84%ED%99%98-%EB%A1%9C%EC%A7%81)
+- [카메라 줌/전환 로직](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A4%8C-%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B3%BC-%EB%A0%8C%EC%A6%88-%EC%A0%84%ED%99%98-%EB%A1%9C%EC%A7%81)
 
 ## 📍 Why ?
 - [왜 MVVM 사용해 ?](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
