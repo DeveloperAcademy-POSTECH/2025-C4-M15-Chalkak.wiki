@@ -15,6 +15,7 @@
 - [해상도/fps설정 로직](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/%ED%95%B4%EC%83%81%EB%8F%84-fps%EC%84%A4%EC%A0%95-%EB%A1%9C%EC%A7%81)
 - [CameraManger](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/CameraManager)
 - [카메라 줌/전환 로직](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A4%8C-%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B3%BC-%EB%A0%8C%EC%A6%88-%EC%A0%84%ED%99%98-%EB%A1%9C%EC%A7%81)
+- [AVFoundation 초점](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/AVFoundation-%EC%B4%88%EC%A0%90-%ED%99%9C%EC%9A%A9)
 
 ## 📍 Why ?
 - [왜 MVVM 사용해 ?](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
