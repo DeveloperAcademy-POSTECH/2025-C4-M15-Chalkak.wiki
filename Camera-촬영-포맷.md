@@ -1,3 +1,6 @@
+### 개요
+팀 회의를거쳐 내부적으로는 4K해상도는 용량면에서, 그리고 비전문가 여행릴스에 맞지않는다고 판단하여 1080p이하인 HD화질에 60fps을 지원하기로 합의를 했고, 그에 맞게 30fps로 설정되어있던 Snappie 카메라 설정을 60fps로 변경하는 과정을 설명하고자 한다. 
+
 ### Camera Foramt이란?
 `AVCaptureDevice`에서 Format은 카메라 촬영에 관련된 여러가지 정보가 담겨있다. 프로젝트에서 따로 활용한 부분은 해상도와 프레임레이트지만, 최대줌, 업스케일링 범위,  픽셀포맷 등등.. 다양한 정보가 담긴다.
 
@@ -74,4 +77,35 @@ do {
     device.unlockForConfiguration()
 } catch {
     print("프레임 설정 오류 \(error)")
+}
+```
+
+
+### 상세 구현
+
+#### 해상도 계산 및 제한
+```swift
+let dimensions = CMVideoFormatDescriptionGetDimensions(format.formatDescription)
+let currentResolution = dimensions.width * dimensions.height
+
+// 1080p 제한 1920 × 1080 = 2,073,600
+if currentResolution <= 2073600 {
+    //...위와 동일합니다.
+}
+```
+
+dimensions는 `CMVideoDimensions` 구조체로, width, height값을 가져올 수 있다. 
+즉 해당 포맷이, 아까 로그를 예시로 들면 
+`..., 192x 144` 중간에 해상도가 있는데 이부분을 width,height를 struct형태로 반환해주는 함수이다. 
+```swift
+@available(iOS 4.0, *)
+public struct CMVideoDimensions {
+
+    public init()
+
+    public init(width: Int32, height: Int32)
+
+    public var width: Int32
+
+    public var height: Int32
 }
