@@ -95,17 +95,39 @@ if currentResolution <= 2073600 {
 ```
 
 dimensions는 `CMVideoDimensions` 구조체로, width, height값을 가져올 수 있다. 
-즉 해당 포맷이, 아까 로그를 예시로 들면 
-`..., 192x 144` 중간에 해상도가 있는데 이부분을 width,height를 struct형태로 반환해주는 함수이다. 
+포맷을 인자값으로 받고, 해당 포맷에서 화면 해상도를 구해주는 메소드인데,
+아까 로그를 예시로 들면 `..., 192 x 144`로 중간에 해상도가 있는데 이부분을 width,height를 struct형태로 반환해주는 함수라고 보면된다. 
+
+CMVideoDimensions 구조체 형태는 다음과 같다.
 ```swift
 @available(iOS 4.0, *)
 public struct CMVideoDimensions {
-
-    public init()
-
+    public init()=
     public init(width: Int32, height: Int32)
-
     public var width: Int32
-
     public var height: Int32
 }
+```
+
+그 후에는 1080p(width * height(1920 * 1080))보다 작은 상태로 필터를 한 번 해준다음, 
+이번에는 `videoSupportedFrameRateRanges`를 통해서 `[AVFrameRateRange]` 배열을 가져올 수 있는데, 
+```swift
+open var minFrameRate: Float64 { get }
+open var maxFrameRate: Float64 { get }
+open var maxFrameDuration: CMTime { get }
+open var minFrameDuration: CMTime { get }
+```
+여기에서 `maxFrameRate`를 참조해서 60fps을 지원하는지 확인할 수 있다.
+
+#### 그렇다면 아래 maxFrameDuration,minFrameDuration은 무엇인가?
+
+>FrameDuration :  프레임 간의 시간 간격값
+<프레임 하나를 표시하는 데 걸리는 시간>을`CMTime` 단위로 표현한 것
+
+**예시: 60.0fps -> minFrameDuration : 1/60초**
+
+### 실제 60fps 적용
+이제 60fps지원이 가능한 포맷만 추렸으니 카메라 설정 세팅에서 이를 적용하도록한다. 
+```swift
+let frameDuration = CMTime(value: 1, timescale: 60)
+```
