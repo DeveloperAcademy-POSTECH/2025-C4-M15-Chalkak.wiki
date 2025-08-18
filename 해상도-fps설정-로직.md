@@ -62,7 +62,7 @@ device.activeVideoMaxFrameDuration = frameDuration
 
 `configureFrameRate` 메소드는 먼저 1080p 이하이면서 60fps가 가능한 포맷을 찾은 뒤(`targetFormat`) 그 값을 갖고 다음과 같이 화질과 60fps를 순차적으로 적용한다.
 ```swift
-// ✅ 올바른 접근: Format을 먼저 설정하고 프레임레이트 적용
+// Format을 먼저 설정하고 프레임레이트 적용
 do {
     try device.lockForConfiguration()
     
