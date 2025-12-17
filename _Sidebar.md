@@ -5,6 +5,8 @@
 - [Sprint](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 
 ## 📂 Development Log
+#### 피드백
+- [Vision 피드백 개선하기](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Vision-%ED%94%BC%EB%93%9C%EB%B0%B1-%EC%A0%95%ED%99%95%EB%8F%84-%EA%B0%9C%EC%84%A0)
 #### 기울기
 - [기울기 값 받아오기](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/CoreMotion-%ED%99%9C%EC%9A%A9%ED%95%B4%EC%84%9C-%EA%B8%B0%EC%9A%B8%EA%B8%B0-%EB%B0%9B%EC%95%84%EC%98%A4%EA%B8%B0)
 - [받아온 기울기 값 처리하기](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
