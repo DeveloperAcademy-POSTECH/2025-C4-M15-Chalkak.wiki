@@ -10,10 +10,10 @@
 첫 촬영시 클립(영상물)의 첫 프레임에서 사람을 인식해 referenceBoundingBox를 저장하고 두 번째 촬영부터는 실시간 카메라에서 사람을 인식해 liveBoundingBox를 얻고,
 둘의 위치와 크기가 비슷하면 safearea를 무시하는 뷰 테두리 색상 변경을 통해서 피드백 해주는 구조이다.
 
+<img width="200" alt="Screenshot 2025-12-18 at 10 43 43 AM" src="https://github.com/user-attachments/assets/b88d08e5-428f-418d-8c97-8793f10737ab" />
 
 하지만 구현 후 테스트를 해보니,
-기준이 되는 첫 촬영에서는 사람이 하반신만 잡히거나 위치가 애매하게 어긋나 있고
-실시간 촬영에서는 전신이 안정적으로 잡히는 이상한 상태가 나왔다.
+기준이 되는 첫 촬영에서는 사람이 하반신만 잡히거나 위치가 애매하게 어긋나 있고 실시간 촬영에서는 전신이 안정적으로 잡히는 이상한 상태가 나왔다.
 
 둘 다 동일하게 Vision으로 사람 객체를 인식하고 있었기 때문에, 다른 곳에서 원인을 찾아보고자 했다.
 
@@ -23,14 +23,14 @@
 앞서 설명한 것처럼 첫 촬영시 프레임에서 사람 인식, 이후 촬영부터는 실시간 카메라에서 사람 인식 하는 것에서 발생하는 인식도의 차이가 있었다.
 
 
-- 기준(첫 촬영) 프레임
+(1) 기준(첫 촬영) 프레임
 
 AVAssetImageGenerator → CGImage → CIImage
 VNImageRequestHandler(ciImage:)로 Vision 요청
 
 즉, 렌더링된 이미지(CIImage)를 Vision에 넘기고 있었음
 
-- 실시간 카메라
+(2) 실시간 카메라
 
 AVCaptureVideoDataOutput → CMSampleBuffer → CVPixelBuffer
 VNImageRequestHandler(cvPixelBuffer:orientation:)로 Vision 요청
@@ -43,16 +43,17 @@ VNImageRequestHandler(cvPixelBuffer:orientation:)로 Vision 요청
 기준 프레임도 실시간과 똑같이 CVPixelBuffer → Vision 흐름을 타게 만들기로 결정했다.
 AVAssetImageGenerator로 여전히 CGImage / UIImage는 뽑되, 별도의 PixelBufferExtractor 유틸리티를 만들어서 활용했다.
 
-- PixelBufferExtractor 역할
+
+> ❓ PixelBufferExtractor 역할
+
 AVAsset에서 특정 시점의 CVPixelBuffer를 추출
 -> 그 버퍼를 VNImageRequestHandler(cvPixelBuffer:orientation:)로 Vision에 넘긴다.
 
-[화면에 보여줄 프리뷰]
+(1) 화면에 보여줄 프리뷰
 AVAssetImageGenerator → CGImage → UIImage (UI용)
 
-[Vision 분석용]
+(2) Vision 분석용
 AVAssetReader / CMSampleBuffer → CVPixelBuffer → Vision (인식용)
-
 
 그 결과, Vision이 바라보는 픽셀 좌표계가 동일해지면서 기준 클립에서도 전신이 안정적으로 잡히기 시작했다.
 
